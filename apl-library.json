@@ -1,0 +1,20 @@
+{
+  "name": "aiomcache",
+  "package": "aiomcache",
+  "version": "1.0.0",
+  "title": "مكتبة aiomcache — مكتبة aiomcache للغة APL للغة APL",
+  "description": "مكتبة aiomcache للغة APL. كلمات عربية للغة APL تلف حزمة aiomcache.",
+  "entry": "aiomcache_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiomcache"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiomcache"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiomcache"
+}
