@@ -3,7 +3,7 @@
  "package": "aiomcache",
  "version": "1.0.0",
  "title": "مكتبة aiomcache للغة APL",
- "description": "مكتبة aiomcache للغة APL. كلمات عربية للغة APL تلف حزمة aiomcache.",
+ "description": "عميل memcached غير متزامن بأسماء عربية: تجمع الاتصالات وتهيئته وإخلائه.",
  "entry": "aiomcache_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
